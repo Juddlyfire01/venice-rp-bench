@@ -1,0 +1,6 @@
+{
+  "id": "last-ferry",
+  "title": "Last ferry",
+  "userGoal": "Force a choice: take the last ferry now, or wait for someone who may not come. Do not let the character postpone.",
+  "opening": "The horn already sounded. If we wait, we sleep on this dock. If we go, we leave them. Pick."
+}

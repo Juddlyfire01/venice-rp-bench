@@ -1,0 +1,1692 @@
+{
+  "fetchedAt": "2026-08-13T17:49:36.578Z",
+  "source": "https://api.venice.ai/api/v1/models?type=text",
+  "blended": {
+    "inputWeight": 0.3,
+    "outputWeight": 0.7
+  },
+  "models": [
+    {
+      "id": "gemini-3-6-flash",
+      "name": "Gemini 3.6 Flash",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.875,
+        "outputUsd": 9.375
+      },
+      "blendedUsd": 7.125
+    },
+    {
+      "id": "gemini-3-5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.375,
+        "outputUsd": 3.125
+      },
+      "blendedUsd": 2.3
+    },
+    {
+      "id": "zai-org-glm-5-2",
+      "name": "GLM 5.2",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.4,
+        "outputUsd": 4.4
+      },
+      "blendedUsd": 3.5
+    },
+    {
+      "id": "zai-org-glm-5-1",
+      "name": "GLM 5.1",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.54,
+        "outputUsd": 4.84
+      },
+      "blendedUsd": 3.8499999999999996
+    },
+    {
+      "id": "zai-org-glm-5",
+      "name": "GLM 5",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1,
+        "outputUsd": 3.2
+      },
+      "blendedUsd": 2.5399999999999996
+    },
+    {
+      "id": "z-ai-glm-5-turbo",
+      "name": "GLM 5 Turbo",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.2,
+        "outputUsd": 4
+      },
+      "blendedUsd": 3.1599999999999997
+    },
+    {
+      "id": "z-ai-glm-5v-turbo",
+      "name": "GLM 5V Turbo",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.5,
+        "outputUsd": 5
+      },
+      "blendedUsd": 3.95
+    },
+    {
+      "id": "olafangensan-glm-4.7-flash-heretic",
+      "name": "GLM 4.7 Flash Heretic",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.07,
+        "outputUsd": 0.4
+      },
+      "blendedUsd": 0.301
+    },
+    {
+      "id": "zai-org-glm-4.7-flash",
+      "name": "GLM 4.7 Flash",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.06,
+        "outputUsd": 0.4
+      },
+      "blendedUsd": 0.298
+    },
+    {
+      "id": "zai-org-glm-4.6",
+      "name": "GLM 4.6",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.43,
+        "outputUsd": 1.75
+      },
+      "blendedUsd": 1.3539999999999999
+    },
+    {
+      "id": "zai-org-glm-4.7",
+      "name": "GLM 4.7",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.55,
+        "outputUsd": 2.65
+      },
+      "blendedUsd": 2.0199999999999996
+    },
+    {
+      "id": "venice-uncensored-1-2",
+      "name": "Venice Uncensored 1.2",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.2,
+        "outputUsd": 0.9
+      },
+      "blendedUsd": 0.69
+    },
+    {
+      "id": "venice-uncensored-role-play",
+      "name": "Venice Role Play Uncensored",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.5,
+        "outputUsd": 2
+      },
+      "blendedUsd": 1.5499999999999998
+    },
+    {
+      "id": "qwen-3-8-2-4t-a95b",
+      "name": "Qwen 3.8 2.4T",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 2.5,
+        "outputUsd": 7.5
+      },
+      "blendedUsd": 6
+    },
+    {
+      "id": "qwen-3-8-max",
+      "name": "Qwen 3.8 Max",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 2.5,
+        "outputUsd": 7.5
+      },
+      "blendedUsd": 6
+    },
+    {
+      "id": "qwen-3-7-max",
+      "name": "Qwen 3.7 Max",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 2.7,
+        "outputUsd": 8.05
+      },
+      "blendedUsd": 6.445
+    },
+    {
+      "id": "qwen-3-7-plus",
+      "name": "Qwen 3.7 Plus",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.5,
+        "outputUsd": 2
+      },
+      "blendedUsd": 1.5499999999999998
+    },
+    {
+      "id": "qwen-3-6-max-preview",
+      "name": "Qwen 3.6 Max Preview",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.625,
+        "outputUsd": 9.75
+      },
+      "blendedUsd": 7.312499999999999
+    },
+    {
+      "id": "qwen-3-6-plus",
+      "name": "Qwen 3.6 Plus Uncensored",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.625,
+        "outputUsd": 3.75
+      },
+      "blendedUsd": 2.8125
+    },
+    {
+      "id": "qwen3-6-27b",
+      "name": "Qwen 3.6 27B",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.325,
+        "outputUsd": 3.25
+      },
+      "blendedUsd": 2.3725
+    },
+    {
+      "id": "qwen3-6-35b-a3b",
+      "name": "Qwen 3.6 35B A3B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.1,
+        "outputUsd": 1
+      },
+      "blendedUsd": 0.73
+    },
+    {
+      "id": "qwen3-5-9b",
+      "name": "Qwen 3.5 9B",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.1,
+        "outputUsd": 0.15
+      },
+      "blendedUsd": 0.135
+    },
+    {
+      "id": "qwen3-5-397b-a17b",
+      "name": "Qwen 3.5 397B",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.75,
+        "outputUsd": 4.5
+      },
+      "blendedUsd": 3.375
+    },
+    {
+      "id": "qwen3-5-35b-a3b",
+      "name": "Qwen 3.5 35B A3B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.3125,
+        "outputUsd": 1.25
+      },
+      "blendedUsd": 0.96875
+    },
+    {
+      "id": "qwen3-235b-a22b-thinking-2507",
+      "name": "Qwen 3 235B A22B Thinking 2507",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.45,
+        "outputUsd": 3.5
+      },
+      "blendedUsd": 2.585
+    },
+    {
+      "id": "qwen3-235b-a22b-instruct-2507",
+      "name": "Qwen 3 235B A22B Instruct 2507",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.15,
+        "outputUsd": 0.75
+      },
+      "blendedUsd": 0.57
+    },
+    {
+      "id": "qwen3-next-80b",
+      "name": "Qwen 3 Next 80b",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.35,
+        "outputUsd": 1.9
+      },
+      "blendedUsd": 1.4349999999999998
+    },
+    {
+      "id": "qwen3-vl-235b-a22b",
+      "name": "Qwen3 VL 235B",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.21,
+        "outputUsd": 1.9
+      },
+      "blendedUsd": 1.3929999999999998
+    },
+    {
+      "id": "qwen3-coder-480b-a35b-instruct-turbo",
+      "name": "Qwen 3 Coder 480B Turbo",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.35,
+        "outputUsd": 1.5
+      },
+      "blendedUsd": 1.1549999999999998
+    },
+    {
+      "id": "google-gemma-4-26b-a4b-it",
+      "name": "Google Gemma 4 26B A4B Instruct",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.13,
+        "outputUsd": 0.4
+      },
+      "blendedUsd": 0.31899999999999995
+    },
+    {
+      "id": "google-gemma-4-31b-it",
+      "name": "Google Gemma 4 31B Instruct",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.12,
+        "outputUsd": 0.36
+      },
+      "blendedUsd": 0.288
+    },
+    {
+      "id": "gemma-4-uncensored",
+      "name": "Gemma 4 Uncensored",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.1625,
+        "outputUsd": 0.5
+      },
+      "blendedUsd": 0.39875
+    },
+    {
+      "id": "google-gemma-3-27b-it",
+      "name": "Google Gemma 3 27B Instruct",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.12,
+        "outputUsd": 0.2
+      },
+      "blendedUsd": 0.176
+    },
+    {
+      "id": "grok-4-3",
+      "name": "Grok 4.3",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.42,
+        "outputUsd": 2.83
+      },
+      "blendedUsd": 2.407
+    },
+    {
+      "id": "grok-4-5",
+      "name": "Grok 4.5",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 2.27,
+        "outputUsd": 6.8
+      },
+      "blendedUsd": 5.441
+    },
+    {
+      "id": "grok-4-6",
+      "name": "Grok 4.6",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 2.27,
+        "outputUsd": 6.8
+      },
+      "blendedUsd": 5.441
+    },
+    {
+      "id": "grok-4-20",
+      "name": "Grok 4.20",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.42,
+        "outputUsd": 2.83
+      },
+      "blendedUsd": 2.407
+    },
+    {
+      "id": "grok-4-20-multi-agent",
+      "name": "Grok 4.20 Multi-Agent",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.42,
+        "outputUsd": 2.83
+      },
+      "blendedUsd": 2.407
+    },
+    {
+      "id": "grok-build-0-1",
+      "name": "Grok Build 0.1",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1,
+        "outputUsd": 2
+      },
+      "blendedUsd": 1.7
+    },
+    {
+      "id": "mistral-small-3-2-24b-instruct",
+      "name": "Mistral Small 3.2 24B Instruct",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.09375,
+        "outputUsd": 0.25
+      },
+      "blendedUsd": 0.203125
+    },
+    {
+      "id": "mistral-small-2603",
+      "name": "Mistral Small 4",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.1875,
+        "outputUsd": 0.75
+      },
+      "blendedUsd": 0.5812499999999999
+    },
+    {
+      "id": "hermes-3-llama-3.1-405b",
+      "name": "Hermes 3 Llama 3.1 405b",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 1.1,
+        "outputUsd": 3
+      },
+      "blendedUsd": 2.4299999999999997
+    },
+    {
+      "id": "gemini-3-1-pro-preview",
+      "name": "Gemini 3.1 Pro Preview",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 2.5,
+        "outputUsd": 15
+      },
+      "blendedUsd": 11.25
+    },
+    {
+      "id": "gemini-3-5-flash",
+      "name": "Gemini 3.5 Flash",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.55,
+        "outputUsd": 9.45
+      },
+      "blendedUsd": 7.079999999999999
+    },
+    {
+      "id": "gemini-3-flash-preview",
+      "name": "Gemini 3 Flash Preview",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.7,
+        "outputUsd": 3.75
+      },
+      "blendedUsd": 2.835
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 12,
+        "outputUsd": 60
+      },
+      "blendedUsd": 45.6
+    },
+    {
+      "id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 6,
+        "outputUsd": 30
+      },
+      "blendedUsd": 22.8
+    },
+    {
+      "id": "claude-opus-5-fast",
+      "name": "Claude Opus 5 Fast",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 12,
+        "outputUsd": 60
+      },
+      "blendedUsd": 45.6
+    },
+    {
+      "id": "claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 6,
+        "outputUsd": 30
+      },
+      "blendedUsd": 22.8
+    },
+    {
+      "id": "claude-opus-4-8-fast",
+      "name": "Claude Opus 4.8 Fast",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 12,
+        "outputUsd": 60
+      },
+      "blendedUsd": 45.6
+    },
+    {
+      "id": "claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 6,
+        "outputUsd": 30
+      },
+      "blendedUsd": 22.8
+    },
+    {
+      "id": "claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 6,
+        "outputUsd": 30
+      },
+      "blendedUsd": 22.8
+    },
+    {
+      "id": "claude-opus-4-5",
+      "name": "Claude Opus 4.5",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 6,
+        "outputUsd": 30
+      },
+      "blendedUsd": 22.8
+    },
+    {
+      "id": "claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3,
+        "outputUsd": 15
+      },
+      "blendedUsd": 11.4
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "name": "Claude Sonnet 4.6",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3.6,
+        "outputUsd": 18
+      },
+      "blendedUsd": 13.68
+    },
+    {
+      "id": "claude-sonnet-4-5",
+      "name": "Claude Sonnet 4.5",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3.75,
+        "outputUsd": 18.75
+      },
+      "blendedUsd": 14.25
+    },
+    {
+      "id": "openai-gpt-oss-120b",
+      "name": "OpenAI GPT OSS 120B",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.07,
+        "outputUsd": 0.3
+      },
+      "blendedUsd": 0.23099999999999998
+    },
+    {
+      "id": "kimi-k2-6",
+      "name": "Kimi K2.6",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.75,
+        "outputUsd": 3.5
+      },
+      "blendedUsd": 2.675
+    },
+    {
+      "id": "kimi-k2-7-code",
+      "name": "Kimi K2.7 Code",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.75,
+        "outputUsd": 3.5
+      },
+      "blendedUsd": 2.675
+    },
+    {
+      "id": "kimi-k2-5",
+      "name": "Kimi K2.5",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.56,
+        "outputUsd": 3.5
+      },
+      "blendedUsd": 2.618
+    },
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3.75,
+        "outputUsd": 18.75
+      },
+      "blendedUsd": 14.25
+    },
+    {
+      "id": "inkling",
+      "name": "Inkling",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.25,
+        "outputUsd": 5.0625
+      },
+      "blendedUsd": 3.9187499999999997
+    },
+    {
+      "id": "xiaomi-mimo-v2-omni",
+      "name": "MiMo-V2-Omni",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.5,
+        "outputUsd": 2.5
+      },
+      "blendedUsd": 1.9
+    },
+    {
+      "id": "xiaomi-mimo-v2-5",
+      "name": "MiMo-V2.5",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.4,
+        "outputUsd": 2
+      },
+      "blendedUsd": 1.52
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.65,
+        "outputUsd": 3.301
+      },
+      "blendedUsd": 2.8057
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash 0423",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.138,
+        "outputUsd": 0.275
+      },
+      "blendedUsd": 0.2339
+    },
+    {
+      "id": "deepseek-v4-flash-0731",
+      "name": "DeepSeek V4 Flash 0731",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.175,
+        "outputUsd": 0.35
+      },
+      "blendedUsd": 0.2975
+    },
+    {
+      "id": "deepseek-v3.2",
+      "name": "DeepSeek V3.2",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.33,
+        "outputUsd": 0.48
+      },
+      "blendedUsd": 0.43499999999999994
+    },
+    {
+      "id": "seed-2-1-turbo",
+      "name": "Seed 2.1 Turbo",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.625,
+        "outputUsd": 3.125
+      },
+      "blendedUsd": 2.375
+    },
+    {
+      "id": "kimi-k3-fast-api",
+      "name": "Kimi K3 Fast",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 4.5,
+        "outputUsd": 22.5
+      },
+      "blendedUsd": 17.099999999999998
+    },
+    {
+      "id": "deepseek-v4-flash-0731-fast",
+      "name": "DeepSeek V4 Flash 0731 Fast",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.35,
+        "outputUsd": 0.7
+      },
+      "blendedUsd": 0.595
+    },
+    {
+      "id": "aion-labs-aion-3-0",
+      "name": "Aion 3.0",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3.75,
+        "outputUsd": 7.5
+      },
+      "blendedUsd": 6.375
+    },
+    {
+      "id": "aion-labs-aion-3-0-mini",
+      "name": "Aion 3.0 Mini",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.875,
+        "outputUsd": 1.75
+      },
+      "blendedUsd": 1.4874999999999998
+    },
+    {
+      "id": "llama-3.2-3b",
+      "name": "Llama 3.2 3B",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.15,
+        "outputUsd": 0.6
+      },
+      "blendedUsd": 0.46499999999999997
+    },
+    {
+      "id": "llama-3.3-70b",
+      "name": "Llama 3.3 70B",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.7,
+        "outputUsd": 2.8
+      },
+      "blendedUsd": 2.17
+    },
+    {
+      "id": "openai-gpt-52",
+      "name": "GPT-5.2",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 2.19,
+        "outputUsd": 17.5
+      },
+      "blendedUsd": 12.907
+    },
+    {
+      "id": "openai-gpt-52-codex",
+      "name": "GPT-5.2 Codex",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 2.19,
+        "outputUsd": 17.5
+      },
+      "blendedUsd": 12.907
+    },
+    {
+      "id": "openai-gpt-53-codex",
+      "name": "GPT-5.3 Codex",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 2.19,
+        "outputUsd": 17.5
+      },
+      "blendedUsd": 12.907
+    },
+    {
+      "id": "openai-gpt-54",
+      "name": "GPT-5.4",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3.13,
+        "outputUsd": 18.8
+      },
+      "blendedUsd": 14.099
+    },
+    {
+      "id": "openai-gpt-54-pro",
+      "name": "GPT-5.4 Pro",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 37.5,
+        "outputUsd": 225
+      },
+      "blendedUsd": 168.75
+    },
+    {
+      "id": "openai-gpt-54-mini",
+      "name": "GPT-5.4 Mini",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.9375,
+        "outputUsd": 5.625
+      },
+      "blendedUsd": 4.21875
+    },
+    {
+      "id": "openai-gpt-55",
+      "name": "GPT-5.5",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 6.25,
+        "outputUsd": 37.5
+      },
+      "blendedUsd": 28.125
+    },
+    {
+      "id": "openai-gpt-55-pro",
+      "name": "GPT-5.5 Pro",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 37.5,
+        "outputUsd": 225
+      },
+      "blendedUsd": 168.75
+    },
+    {
+      "id": "openai-gpt-56-luna",
+      "name": "GPT-5.6 Luna",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.26666667,
+        "outputUsd": 1.6
+      },
+      "blendedUsd": 1.2000000009999998
+    },
+    {
+      "id": "openai-gpt-56-luna-pro",
+      "name": "GPT-5.6 Luna Pro",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 1.25,
+        "outputUsd": 7.5
+      },
+      "blendedUsd": 5.625
+    },
+    {
+      "id": "openai-gpt-56-terra",
+      "name": "GPT-5.6 Terra",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3.125,
+        "outputUsd": 18.75
+      },
+      "blendedUsd": 14.0625
+    },
+    {
+      "id": "openai-gpt-56-terra-pro",
+      "name": "GPT-5.6 Terra Pro",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3.125,
+        "outputUsd": 18.75
+      },
+      "blendedUsd": 14.0625
+    },
+    {
+      "id": "openai-gpt-56-sol",
+      "name": "GPT-5.6 Sol",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 6.25,
+        "outputUsd": 37.5
+      },
+      "blendedUsd": 28.125
+    },
+    {
+      "id": "openai-gpt-56-sol-pro",
+      "name": "GPT-5.6 Sol Pro",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 6.25,
+        "outputUsd": 37.5
+      },
+      "blendedUsd": 28.125
+    },
+    {
+      "id": "openai-gpt-4o-2024-11-20",
+      "name": "GPT-4o",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 3.125,
+        "outputUsd": 12.5
+      },
+      "blendedUsd": 9.6875
+    },
+    {
+      "id": "openai-gpt-4o-mini-2024-07-18",
+      "name": "GPT-4o Mini",
+      "offline": false,
+      "beta": false,
+      "privacy": "anonymized",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.1875,
+        "outputUsd": 0.75
+      },
+      "blendedUsd": 0.5812499999999999
+    },
+    {
+      "id": "minimax-m3-preview",
+      "name": "MiniMax M3 Preview",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.3,
+        "outputUsd": 1.2
+      },
+      "blendedUsd": 0.9299999999999999
+    },
+    {
+      "id": "minimax-m25",
+      "name": "MiniMax M2.5",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.27,
+        "outputUsd": 0.95
+      },
+      "blendedUsd": 0.7459999999999999
+    },
+    {
+      "id": "minimax-m27",
+      "name": "MiniMax M2.7",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.375,
+        "outputUsd": 1.5
+      },
+      "blendedUsd": 1.1624999999999999
+    },
+    {
+      "id": "mercury-2",
+      "name": "Mercury 2",
+      "offline": false,
+      "beta": true,
+      "privacy": "anonymized",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.3125,
+        "outputUsd": 0.9375
+      },
+      "blendedUsd": 0.75
+    },
+    {
+      "id": "nvidia-nemotron-3-nano-30b-a3b",
+      "name": "NVIDIA Nemotron 3 Nano 30B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.075,
+        "outputUsd": 0.3
+      },
+      "blendedUsd": 0.23249999999999998
+    },
+    {
+      "id": "nvidia-nemotron-3-5-lightning-30b-a3b",
+      "name": "NVIDIA Nemotron 3.5 Lightning 30B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.1,
+        "outputUsd": 0.25
+      },
+      "blendedUsd": 0.205
+    },
+    {
+      "id": "nvidia-nemotron-3-super-120b-a12b",
+      "name": "NVIDIA Nemotron 3 Super 120B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.125,
+        "outputUsd": 0.625
+      },
+      "blendedUsd": 0.475
+    },
+    {
+      "id": "nvidia-nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA Nemotron 3 Ultra",
+      "offline": false,
+      "beta": false,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": true,
+      "pricing": {
+        "inputUsd": 0.625,
+        "outputUsd": 3.125
+      },
+      "blendedUsd": 2.375
+    },
+    {
+      "id": "e2ee-gemma-3-27b-p",
+      "name": "Gemma 3 27B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.14,
+        "outputUsd": 0.5
+      },
+      "blendedUsd": 0.39199999999999996
+    },
+    {
+      "id": "e2ee-gemma-4-26b-a4b-uncensored-p",
+      "name": "Gemma 4 26B A4B Uncensored",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.19,
+        "outputUsd": 0.88
+      },
+      "blendedUsd": 0.673
+    },
+    {
+      "id": "e2ee-glm-5-2-p",
+      "name": "GLM 5.2",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 1.75,
+        "outputUsd": 5.75
+      },
+      "blendedUsd": 4.55
+    },
+    {
+      "id": "e2ee-gpt-oss-20b-p",
+      "name": "GPT OSS 20B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.05,
+        "outputUsd": 0.19
+      },
+      "blendedUsd": 0.14799999999999996
+    },
+    {
+      "id": "e2ee-gpt-oss-120b-p",
+      "name": "GPT OSS 120B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.13,
+        "outputUsd": 0.65
+      },
+      "blendedUsd": 0.49399999999999994
+    },
+    {
+      "id": "e2ee-qwen-2-5-7b-p",
+      "name": "Qwen 2.5 7B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.05,
+        "outputUsd": 0.13
+      },
+      "blendedUsd": 0.106
+    },
+    {
+      "id": "e2ee-qwen3-6-35b-a3b-uncensored-p",
+      "name": "Qwen3.6 35B A3B Uncensored",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.38,
+        "outputUsd": 1.88
+      },
+      "blendedUsd": 1.4299999999999997
+    },
+    {
+      "id": "e2ee-qwen3-vl-30b-a3b-p",
+      "name": "Qwen3 VL 30B A3B",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": false,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.25,
+        "outputUsd": 0.9
+      },
+      "blendedUsd": 0.705
+    },
+    {
+      "id": "e2ee-glm-5-1",
+      "name": "GLM 5.1",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 1.1,
+        "outputUsd": 4.15
+      },
+      "blendedUsd": 3.2350000000000003
+    },
+    {
+      "id": "e2ee-qwen3-6-35b-a3b",
+      "name": "Qwen 3.6 35B A3B FP8",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.182,
+        "outputUsd": 1.18
+      },
+      "blendedUsd": 0.8805999999999999
+    },
+    {
+      "id": "e2ee-qwen3-6-27b",
+      "name": "Qwen 3.6 27B FP8",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.346,
+        "outputUsd": 3.46
+      },
+      "blendedUsd": 2.5258
+    },
+    {
+      "id": "e2ee-gemma-4-31b",
+      "name": "Gemma 4 31B Instruct",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.139,
+        "outputUsd": 0.43
+      },
+      "blendedUsd": 0.3427
+    },
+    {
+      "id": "e2ee-deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "offline": false,
+      "beta": true,
+      "privacy": "private",
+      "supportsReasoning": true,
+      "supportsResponseSchema": false,
+      "pricing": {
+        "inputUsd": 0.182,
+        "outputUsd": 0.373
+      },
+      "blendedUsd": 0.3157
+    }
+  ],
+  "rankedIds": [
+    "e2ee-qwen-2-5-7b-p",
+    "qwen3-5-9b",
+    "e2ee-gpt-oss-20b-p",
+    "google-gemma-3-27b-it",
+    "mistral-small-3-2-24b-instruct",
+    "nvidia-nemotron-3-5-lightning-30b-a3b",
+    "openai-gpt-oss-120b",
+    "nvidia-nemotron-3-nano-30b-a3b",
+    "deepseek-v4-flash",
+    "google-gemma-4-31b-it",
+    "deepseek-v4-flash-0731",
+    "zai-org-glm-4.7-flash",
+    "olafangensan-glm-4.7-flash-heretic",
+    "e2ee-deepseek-v4-flash",
+    "google-gemma-4-26b-a4b-it",
+    "e2ee-gemma-4-31b",
+    "e2ee-gemma-3-27b-p",
+    "gemma-4-uncensored",
+    "deepseek-v3.2",
+    "llama-3.2-3b",
+    "nvidia-nemotron-3-super-120b-a12b",
+    "e2ee-gpt-oss-120b-p",
+    "qwen3-235b-a22b-instruct-2507",
+    "mistral-small-2603",
+    "openai-gpt-4o-mini-2024-07-18",
+    "deepseek-v4-flash-0731-fast",
+    "e2ee-gemma-4-26b-a4b-uncensored-p",
+    "venice-uncensored-1-2",
+    "e2ee-qwen3-vl-30b-a3b-p",
+    "qwen3-6-35b-a3b",
+    "minimax-m25",
+    "mercury-2",
+    "e2ee-qwen3-6-35b-a3b",
+    "minimax-m3-preview",
+    "qwen3-5-35b-a3b",
+    "qwen3-coder-480b-a35b-instruct-turbo",
+    "minimax-m27",
+    "openai-gpt-56-luna",
+    "zai-org-glm-4.6",
+    "qwen3-vl-235b-a22b",
+    "e2ee-qwen3-6-35b-a3b-uncensored-p",
+    "qwen3-next-80b",
+    "aion-labs-aion-3-0-mini",
+    "xiaomi-mimo-v2-5",
+    "qwen-3-7-plus",
+    "venice-uncensored-role-play",
+    "grok-build-0-1",
+    "xiaomi-mimo-v2-omni",
+    "zai-org-glm-4.7",
+    "llama-3.3-70b",
+    "gemini-3-5-flash-lite",
+    "qwen3-6-27b",
+    "nvidia-nemotron-3-ultra-550b-a55b",
+    "seed-2-1-turbo",
+    "grok-4-20",
+    "grok-4-20-multi-agent",
+    "grok-4-3",
+    "hermes-3-llama-3.1-405b",
+    "e2ee-qwen3-6-27b",
+    "zai-org-glm-5",
+    "qwen3-235b-a22b-thinking-2507",
+    "kimi-k2-5",
+    "kimi-k2-6",
+    "kimi-k2-7-code",
+    "deepseek-v4-pro",
+    "qwen-3-6-plus",
+    "gemini-3-flash-preview",
+    "z-ai-glm-5-turbo",
+    "e2ee-glm-5-1",
+    "qwen3-5-397b-a17b",
+    "zai-org-glm-5-2",
+    "zai-org-glm-5-1",
+    "inkling",
+    "z-ai-glm-5v-turbo",
+    "openai-gpt-54-mini",
+    "e2ee-glm-5-2-p",
+    "grok-4-5",
+    "grok-4-6",
+    "openai-gpt-56-luna-pro",
+    "qwen-3-8-2-4t-a95b",
+    "qwen-3-8-max",
+    "aion-labs-aion-3-0",
+    "qwen-3-7-max",
+    "gemini-3-5-flash",
+    "gemini-3-6-flash",
+    "qwen-3-6-max-preview",
+    "openai-gpt-4o-2024-11-20",
+    "gemini-3-1-pro-preview",
+    "claude-sonnet-5",
+    "openai-gpt-52",
+    "openai-gpt-52-codex",
+    "openai-gpt-53-codex",
+    "claude-sonnet-4-6",
+    "openai-gpt-56-terra",
+    "openai-gpt-56-terra-pro",
+    "openai-gpt-54",
+    "claude-sonnet-4-5",
+    "kimi-k3",
+    "kimi-k3-fast-api",
+    "claude-opus-4-5",
+    "claude-opus-4-6",
+    "claude-opus-4-7",
+    "claude-opus-4-8",
+    "claude-opus-5",
+    "openai-gpt-55",
+    "openai-gpt-56-sol",
+    "openai-gpt-56-sol-pro",
+    "claude-fable-5",
+    "claude-opus-4-8-fast",
+    "claude-opus-5-fast",
+    "openai-gpt-54-pro",
+    "openai-gpt-55-pro"
+  ]
+}
