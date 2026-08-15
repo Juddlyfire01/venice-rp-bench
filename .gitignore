@@ -2,5 +2,6 @@ node_modules/
 dist/
 .env
 results/
+.chrome-print-profile/
 *.log
 .DS_Store

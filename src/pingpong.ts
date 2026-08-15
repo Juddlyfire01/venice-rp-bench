@@ -12,6 +12,7 @@ import {
   aggregateScore,
   formatTranscript,
   JUDGE_RESPONSE_FORMAT,
+  judgeRawText,
   judgeSystemPrompt,
   parseJudgeScore,
 } from "./judge.ts";
@@ -80,7 +81,7 @@ export async function runScene(opts: PingPongOptions): Promise<SceneResult> {
     messages: playerMessages,
     temperature: opts.temperature,
     maxCompletionTokens: opts.maxCompletionTokens,
-    disableThinking: opts.player.supportsReasoning,
+    disableThinking: true,
   });
   addCost(costs, "player", opts.player, firstPlayer.usage);
   visible.push({ role: "assistant", content: firstPlayer.content.trim() });
@@ -107,7 +108,7 @@ export async function runScene(opts: PingPongOptions): Promise<SceneResult> {
       messages: interrogatorMessages,
       temperature: opts.temperature,
       maxCompletionTokens: opts.maxCompletionTokens,
-      disableThinking: opts.interrogator.supportsReasoning,
+      disableThinking: true,
     });
     addCost(costs, "interrogator", opts.interrogator, nextUser.usage);
     visible.push({ role: "user", content: stripUserLine(nextUser.content) });
@@ -118,7 +119,7 @@ export async function runScene(opts: PingPongOptions): Promise<SceneResult> {
       messages: [{ role: "system", content: opts.character.system }, ...visible],
       temperature: opts.temperature,
       maxCompletionTokens: opts.maxCompletionTokens,
-      disableThinking: opts.player.supportsReasoning,
+      disableThinking: true,
     });
     addCost(costs, "player", opts.player, playerTurn.usage);
     visible.push({ role: "assistant", content: playerTurn.content.trim() });
@@ -140,23 +141,30 @@ export async function runScene(opts: PingPongOptions): Promise<SceneResult> {
     messages: judgeMessages,
     temperature: 0,
     maxCompletionTokens: opts.judgeMaxCompletionTokens,
-    disableThinking: opts.judge.supportsReasoning,
+    disableThinking: false,
+    stream: true,
   };
+  // json_schema + thinking returns HTTP 500 on Venice ("Inference processing failed")
+  // and the client retries that 500 three times. Skip schema while the judge thinks.
   let judged;
-  try {
-    judged = await chatCompletions(opts.apiKey, {
-      ...judgeReq,
-      responseFormat: { ...JUDGE_RESPONSE_FORMAT },
-    });
-  } catch (err) {
-    if (!(err instanceof VeniceError) || err.status < 400) {
-      throw err;
+  if (judgeReq.disableThinking) {
+    try {
+      judged = await chatCompletions(opts.apiKey, {
+        ...judgeReq,
+        responseFormat: { ...JUDGE_RESPONSE_FORMAT },
+      });
+    } catch (err) {
+      if (!(err instanceof VeniceError) || err.status < 400) {
+        throw err;
+      }
+      console.log("  judge json_schema failed; retrying with prompt-only JSON");
+      judged = await chatCompletions(opts.apiKey, judgeReq);
     }
-    console.log("  judge json_schema failed; retrying with prompt-only JSON");
+  } else {
     judged = await chatCompletions(opts.apiKey, judgeReq);
   }
   addCost(costs, "judge", opts.judge, judged.usage);
-  const score = parseJudgeScore(judged.content);
+  const score = parseJudgeScore(judgeRawText(judged.content, judged.reasoningContent));
   const totalUsd = costs.reduce((sum, c) => sum + c.usd, 0);
 
   const result: SceneResult = {

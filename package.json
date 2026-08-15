@@ -12,6 +12,7 @@
     "catalog": "tsx src/cli.ts catalog",
     "run": "tsx src/cli.ts run",
     "report": "tsx src/cli.ts report",
+    "pdf": "tsx src/cli.ts pdf",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
